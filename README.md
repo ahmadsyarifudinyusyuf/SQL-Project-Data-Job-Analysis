@@ -51,7 +51,7 @@ Here's the breakdown of the top data analyst jobs in 2023:
 - **Cross-Industry Demand & Niche Specialization:** High compensation is not restricted to Big Tech (Meta, Pinterest). Healthcare (Uclahealthcareers, $217K), telecom (AT&T, $255.8K), fintech (SmartAsset, $186K–$205K), and autonomous vehicles (Motional, $189K) all appear in the top 10. Specialized domains—such as Marketing, AV Performance Analysis, and Enterprise Risk Management (ERM)—also command strong premiums.
 -**Seniority Drives Top Compensation:** Six of the ten roles explicitly hold leadership or principal-level titles—three Director / Associate Director positions (Meta, AT&T, Inclusively) and three Principal Data Analyst roles (two at SmartAsset, one at Motional). Reaching the $200K+ bracket usually requires moving into management or principal individual-contributor tracks.
 
-![Top Paying Roles](assets\Top_paying_job.webp)
+![Top Paying Roles](assets/Top_paying_job.webp)
 *Bar graph visualizing the salary for the top 10 salaries for data analyst; Gemini generated this graph from my SQL query result*
 
 ### 2. Top Paying skills on Data Analayst Job.
@@ -92,7 +92,7 @@ Here's the breakdown of the most demanded skills for the 10 highest paying data 
 - **Tableau** is also highly sought after, with a bold count of 6
 - Other skills like **R, Snowflake, Pandas, and Excell** show varying degrees of demand.
 
-![Top Paying Skills](assets\Top_demand_skill.jpeg)
+![Top Paying Skills](assets/Top_paying_skill.jpeg)
 *Bar graph visualizing the skills for the top 10 paying Data Analayst Job; Gemini generated this graph from my SQL query result*
 
 ### 3. Top Demanded Skills on Data Analaysts.
@@ -161,7 +161,7 @@ LIMIT 25
 - **Software Development & Develompent Proficiency:** Knowledge in development and deployment tools (GitLab, Kubernates, Airflow), indicates a lucrative crossover bertween data analysis and engineering, with a premium on skills that facilitate automation and efficient data pipeline management.
 - **Cloud Comptuing Expretise:** Familiarity with cloud and data engineering tools (Elasticsearch, Databricks, GCP) underscores the growing importance of cloud-based analystics environments, suggesting that cloud proficiency significantly boosts earing potential in data analytics.
 
-![Top Paying Skills](assets\top_paying_skills.jpeg)
+![Top Paying Skills](assets/top_paying_skills.jpeg)
 *Bar graph visualizing the skills for the top 10 Paying skills on Data Analayst; Gemini generated this graph from my SQL query result*
 
 ### 5. Top Optimal Skills on Data Analyst Jobs.

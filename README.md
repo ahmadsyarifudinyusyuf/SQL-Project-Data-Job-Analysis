@@ -1,10 +1,10 @@
 # Intoduction
 Dive into the data job market! Focusing on data analyst roles, this project explores top-paying jobs, in-demand skills, and where high demand meets high salary in data analytics.
 
-SQL queries? Check them our here: [project_sql](/project_sql/)
+SQL queries? Check them out here: [project_sql](/project_sql/)
 
 # Background
-Drive by a quest to navigate the data analyst job market more effectively, this project was born from a desire to pinpoint top-paid and in-demand skills, streamlining others work to find optimal jobs.
+Driven by a quest to navigate the data analyst job market more effectively, this project was born from a desire to pinpoint top-paid and in-demand skills, streamlining others work to find optimal jobs.
 
 Data hails from [Luke Barousse's SQL Course](https://lukebarousse.com/sql). It's packed with insights on job titles, salaries, locations, and essential skills.
 
@@ -23,10 +23,10 @@ For my deep dive into the data analyst job market, I harnessed the power of seve
 - **Git & GitHub:** Essential for version control and sharing my SQL scripts and analysis, ensuring collaboration and project tracking.
 
 # The Analysis
-Each query for this project aimed at investigating specific of the data analyst job market. Here'w how I approached each question:
+Each query for this project aimed at investigating specific of the data analyst job market. Here's how I approached each question:
 
 ### 1. Top Paying Data Analyst Job
-To identify the highest-paying roles, I filtered data analyst positions by average yearly salary and location, focusing on remote jobs. This query highlight the high paying opportunities in the field.
+To identify the highest-paying roles, I filtered data analyst positions by average yearly salary and location, focusing on remote jobs. This query highlights the high paying opportunities in the field.
 ```sql
     SELECT
         job_postings_fact.job_id,
@@ -49,7 +49,7 @@ To identify the highest-paying roles, I filtered data analyst positions by avera
 Here's the breakdown of the top data analyst jobs in 2023:
 - **Wide Salary Range:** Top-paying Data Analyst roles span from $184,000 to $650,000, with a median of $211,000 and a mean of $264,506. A gap driven almost entirely by a single $650,000 outlier at Mantys.
 - **Cross-Industry Demand & Niche Specialization:** High compensation is not restricted to Big Tech (Meta, Pinterest). Healthcare (Uclahealthcareers, $217K), telecom (AT&T, $255.8K), fintech (SmartAsset, $186K–$205K), and autonomous vehicles (Motional, $189K) all appear in the top 10. Specialized domains—such as Marketing, AV Performance Analysis, and Enterprise Risk Management (ERM)—also command strong premiums.
--**Seniority Drives Top Compensation:** Six of the ten roles explicitly hold leadership or principal-level titles—three Director / Associate Director positions (Meta, AT&T, Inclusively) and three Principal Data Analyst roles (two at SmartAsset, one at Motional). Reaching the $200K+ bracket usually requires moving into management or principal individual-contributor tracks.
+- **Seniority Drives Top Compensation:** Six of the ten roles explicitly hold leadership or principal-level titles—three Director / Associate Director positions (Meta, AT&T, Inclusively) and three Principal Data Analyst roles (two at SmartAsset, one at Motional). Reaching the $200K+ bracket usually requires moving into management or principal individual-contributor tracks.
 
 ![Top Paying Roles](assets/Top_paying_job.webp)
 *Bar graph visualizing the salary for the top 10 salaries for data analyst; Gemini generated this graph from my SQL query result*
@@ -86,7 +86,7 @@ INNER JOIN skills_dim ON skills_job_dim.skill_id = skills_dim.skill_id
 ORDER BY
     salary_year_avg DESC;
 ```
-Here's the breakdown of the most demanded skills for the 10 highest paying data analyst job in 2023:
+Here's the breakdown of the most demanded skills for the 10 highest  in 2023:
 - **SQL** is leading with a bold count of 8
 - **Python** follows closely with a blod count of 7
 - **Tableau** is also highly sought after, with a bold count of 6

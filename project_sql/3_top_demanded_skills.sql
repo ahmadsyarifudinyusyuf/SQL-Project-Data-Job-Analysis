@@ -33,6 +33,9 @@ ORDER BY
     skill_count DESC
 LIMIT 5;
 
+/* Use either of the two queries—you can use the one above or the one below, 
+    as both yield the same result.
+*/
 
 SELECT
     skills_dim.skills,
